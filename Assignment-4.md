@@ -36,3 +36,10 @@ We select our desired location from the options available and then we get a dial
 
 On Clicking Select the address is sent to the pick location text field from where by clicking on PICK LOCATION BUTTON we can find our place on google map or to change to a different location we click change location and then repeat the process all over. 
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB4/Documentation/sc7.png?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB4/Documentation/sc8.png?raw=true)
+
+Finally, the result is as follows:
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB4/Documentation/sc9.png?raw=true)
