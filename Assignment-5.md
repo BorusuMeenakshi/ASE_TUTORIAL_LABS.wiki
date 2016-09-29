@@ -31,3 +31,5 @@ These are the wireframes:
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/2.PNG?raw=true)
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/3.PNG?raw=true)
+
+These are the screenshot outputs in both android and web platforms:
