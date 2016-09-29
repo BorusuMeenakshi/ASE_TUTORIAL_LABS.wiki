@@ -22,4 +22,5 @@ I have created an ionic mashup web application. The API'S used are **google know
 
 I have parsed the json data output given by the knowledge graph api and extracted the articleBody message which gives an introduction about search query. This message is passed to speech to text api and then this message is read aloud.
 
-I have also created a login and registration page for users. They have to login first with the correct credentials 
+I have also created a login and registration page for users. They have to login first with the correct credentials and if they are corrected then user will be re-directed to the home page. If not then user will be prompted to add correct credentials. If the user is a new user, then he can go to the registration page and add details to get credentials. With those details user can log in and get access to the home page which is ionic mashup page.
+
