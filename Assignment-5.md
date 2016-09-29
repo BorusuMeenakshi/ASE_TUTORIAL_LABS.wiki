@@ -45,3 +45,15 @@ These are the screenshot outputs in both android and web platforms:
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_5.png?raw=true)
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_6.png?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/ionic_1.PNG?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/ionic_2.PNG?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/ionic_3.PNG?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/ionic_4.PNG?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/ionic_5.PNG?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/ionic_6.PNG?raw=true)
