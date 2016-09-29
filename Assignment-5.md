@@ -17,3 +17,9 @@ Complete the following tasks with Ionic Framework:
 # Web-Application
 
 ## Description
+
+I have created an ionic mashup web application. The API'S used are **google knowledge graph api** and **google text to speech api**. The first api that I used is a knowledge service api. It's main function is to enhance the google search results much better collected from various sources and also display the search results and brief description about search query. The second api that I have used is a text to speech api, the data that I parsed from knowledge graph api is passed to text to speech api and the output is read as a speech. 
+
+I have parsed the json data output given by the knowledge graph api and extracted the articleBody message which gives an introduction about search query. This message is passed to speech to text api and then this message is read aloud.
+
+I have also created a login and registration page for users. They have to login first with the correct credentials 
