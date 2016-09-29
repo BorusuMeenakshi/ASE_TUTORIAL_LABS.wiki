@@ -14,7 +14,7 @@ Complete the following tasks with Ionic Framework:
 
 4.Write at least 3 unit test cases related to your application.
 
-# Web-Application
+# Ionic Mashup Application
 
 ## Description
 
@@ -33,3 +33,5 @@ These are the wireframes:
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/3.PNG?raw=true)
 
 These are the screenshot outputs in both android and web platforms:
+
+
