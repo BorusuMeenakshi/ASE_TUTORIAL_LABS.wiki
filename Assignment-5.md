@@ -34,4 +34,14 @@ These are the wireframes:
 
 These are the screenshot outputs in both android and web platforms:
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_1.png?raw=true)
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_2.png?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_3.png?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_4.png?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_5.png?raw=true)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB5/documentation/Screenshot_6.png?raw=true)
