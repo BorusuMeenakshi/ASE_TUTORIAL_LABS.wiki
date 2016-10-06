@@ -61,6 +61,6 @@ This is the home page display showing our current location using the image taken
 
 These are the home page dislpays with less Zoom level!!!
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot9.png)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot10.png)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot9.png)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot11.png)
