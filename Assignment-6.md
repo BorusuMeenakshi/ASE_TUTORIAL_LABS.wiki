@@ -47,7 +47,14 @@ The image from gallery got uploaded in the sign up form!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot6.png)
 
+This is how we get the address fields details by clicking on get address button!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot7.png)
+
+This is the home page display showing our current location using the image taken from camera!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot8.png)
+
+This is the home page display showing our current location using the image taken from gallery!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB6/documentation/Screenshot9.png)
