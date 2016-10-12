@@ -1,7 +1,7 @@
 **Class-id:6**
 
 **Name:Borusu Vijaya lakshmi Meenakshi**
-# Lab Assignment-5
+# Lab Assignment-6
 ## Question:
 1.Create a signup page with Basic details like First name, Last name, Image, Address etc.
   Image should be populated by using Camera or Gallery.
