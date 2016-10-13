@@ -6,9 +6,9 @@
 ## Question:
 Extend your application created in Lab tutorial 5 with the following:
 
-1. Use at least one cordova plugin related to your project
+1. Use at least one Cordova plugin related to your project
 
-2. Use Yslow to analyse the performance of all your html pages.
+2. Use Yslow to analyse the performance of all your HTML pages.
 
 3. Deploy your application to your android device
 
@@ -18,7 +18,7 @@ Extend your application created in Lab tutorial 5 with the following:
 
 ## Description
 
-I have created an application using my previous ionic mashup Application (Mashup of Google Knowledge Graph Api and text to speech api). In this application, I used cordova geolocation API to track down the co-ordinates of your current location and display them accordingly.
+I have created an application using my previous ionic mashup Application (Mashup of Google Knowledge Graph API and text to speech API). In this application, I used Cordova geolocation API to track down the coordinates of your current location and display them accordingly.
 
 The flow of the application is as follows. Firstly, the pages used in the application are as follows:
 
@@ -42,11 +42,19 @@ In Location page, we used Cordova geolocation plugin, which returns the coordina
 
 Login page:
 
-In login page, we have mainly two fields they are Username and Password and on adding the correct credentials, the user can log into the application and get redirected to the mashup and location page to get coordinates about current location and description about current location.
+In the login page, we have mainly two fields they are Username and Password and on adding the correct credentials, the user can log into the application and get redirected to the mashup and location page to get coordinates about the current location and description about the current location.
 
 Register page:
 
-In register page, we have mainly three fields, they are Username, Email and Password and basing on your details validations are cross checked and if everything is okay then these credentials are saved and user can log in using these credentials.
+In register page, we have mainly three fields, they are Username, Email, and Password and basing on your details validations are cross checked and if everything is okay then these credentials are saved and the user can log in using these credentials.
+
+Flow of the Application:
+
+The flow of the application is as follows, firstly a new user or an existing user logs into the application accordingly and then after he logs into the application, the user gets redirected to location page, where current location coordinates are obtained and hence then by using mashup page we can know what's around these coordinates as google knowledge graph gives detailed description and text to speech API reads out the description. This is the general flow of my application.
+
+
+## 
+
 
 
 
