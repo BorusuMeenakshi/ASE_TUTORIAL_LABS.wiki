@@ -69,12 +69,12 @@ The flow of the application is as follows, firstly a new user or an existing use
 
 ### Android
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_login.PNG?raw=true)
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_register.PNG?raw=true)
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage.PNG?raw=true)
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage1.PNG?raw=true)
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage2.PNG?raw=true)
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_whatshere.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_login.png)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_register.png)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage.png)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage1.png)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage2.png)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_whatshere.png)
 
 
 ### YSlow
