@@ -17,3 +17,4 @@ Extend your application created in Lab tutorial 5 with the following:
 # Cordova plugin and Mashup Application
 
 ## Description
+
