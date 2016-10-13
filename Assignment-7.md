@@ -75,11 +75,11 @@ This is the homepage, where the location page is present and current location co
 
 In the homepage, a location permission is asked and if we allow then current location coordinates are displayed!!
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/homepage_2.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/homepage_3.PNG?raw=true)
 
 In the homepage, location coordinates of current location are displayed!!
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/homepage_3.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/homepage_2.PNG?raw=true)
 
 In the mashup page, the current location coordinates are searched and then nearby place description is returned!!
 
