@@ -5,6 +5,7 @@
 
 ## Question:
 Extend your application created in Lab tutorial 5 with the following:
+
 1. Use at least one cordova plugin related to your project
 
 2. Use Yslow to analyse the performance of all your html pages.
