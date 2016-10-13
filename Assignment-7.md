@@ -53,7 +53,21 @@ Flow of the Application:
 The flow of the application is as follows, firstly a new user or an existing user logs into the application accordingly and then after he logs into the application, the user gets redirected to location page, where current location coordinates are obtained and hence then by using mashup page we can know what's around these coordinates as google knowledge graph gives detailed description and text to speech API reads out the description. This is the general flow of my application.
 
 
-## 
+## Screenshots
+
+### Web Application
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/login.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/login_fail.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/register.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/homepage_1.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/homepage_2.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/homepage_3.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/whatshere_1.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/whatshere_2.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mashup.PNG?raw=true)
+
+### Android
 
 
 
