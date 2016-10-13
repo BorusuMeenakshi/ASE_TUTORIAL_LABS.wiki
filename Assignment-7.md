@@ -91,5 +91,5 @@ The flow of the application is as follows, firstly a new user or an existing use
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow10.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow11.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow12.PNG?raw=true)
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow13.PNG?raw=true)
+
 
