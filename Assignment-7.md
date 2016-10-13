@@ -69,6 +69,27 @@ The flow of the application is as follows, firstly a new user or an existing use
 
 ### Android
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_login.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_register.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage1.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_homepage2.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/mobile_whatshere.PNG?raw=true)
 
 
+### YSlow
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow1.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow2.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow3.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow4.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow5.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow6.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow7.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow8.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow9.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow10.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow11.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow12.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB7/documentation/yslow13.PNG?raw=true)
 
