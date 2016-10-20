@@ -37,15 +37,26 @@ The Rest Mashup Application consists of the following pages:
 
 The Home page consists of three text fields they are:
 
-1.Income field
+1. Income field
 
-2.Bills field
+2. Bills field
 
-3.Miscellaneous expenses field
+3. Miscellaneous expenses field
+
+In the income field, you add in your income and correspondingly the bills and miscellaneous expenses fields too. Bills comprise of your compulsory needs that you have to pay and miscellaneous consists of your extra other expenditures.
+After entering the details, you click on Get Analysis button to get the result. So after you click on the button user gets redirected to another page i.e. Analysis page.
 
 ###Analysis Page
 
+In the analysis page, there is a text field and progress bar. The text field displays the obtained and analyzed output. The progress bar shows us the graphical output. The output that we show through this mashup service is that how much percentage of users expenses are towards unrequired expenses zone. So, by knowing these values user can estimate how much shares of his/her income is actually being wasted so can accordingly save his/her share.
+The progress bar shows the user how much percentage share of unrequired expenses is the user spending.
+This is the synopsis for analysis page.
+
 ###Savings Rest Service
+
+In Savings Rest Service, we calculate the user is managing to save after subtracting all the expenses spent from the income received. So this service gives the output in form of JSON data which displays 
+
+
 
 ###Unrequired expenses percentage share Rest Service
 
