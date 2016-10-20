@@ -73,13 +73,23 @@ In Junit Testing, we write test cases so as to know if our code is working for r
 
 ### Web Application
 
+This is the home page!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot1.PNG)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot2.PNG)
+This is how the field opens up so we can enter our values here!!
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot2.PNG)how we
+
+This is after the values are entered into the fields!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot3.PNG)
 
+When we click on get analysis button, user gets redirected to the analysis page!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot4.PNG)
+
+
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot5.PNG)
 
