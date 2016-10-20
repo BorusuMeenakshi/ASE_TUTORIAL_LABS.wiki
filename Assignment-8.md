@@ -15,8 +15,43 @@ two Rest services.
 
 ## Description
 
-This is my web server mashup application!!
+The Rest Mashup Application consists of the following pages:
 
+1. Home Page
+
+2. Analysis Page
+
+3. Savings(Rest Service 1)
+
+4. Unrequired Expenses percentage share(Rest Service 2)
+
+5. Required Expenses percentage share(Rest Service 3)
+
+6. CalculateTest1(JunitTEST for Rest Service 1)
+
+7. CalculateTest2(JunitTEST for Rest Service 2)
+
+8. CalculateTest3(JunitTEST for Rest Service 3)
+
+###Home Page
+
+The Home page consists of three text fields they are:
+
+1.Income field
+
+2.Bills field
+
+3.Miscellaneous expenses field
+
+###Analysis Page
+
+###Savings Rest Service
+
+###Unrequired expenses percentage share Rest Service
+
+###Required expenses percentage share Rest Service
+
+###Junit Testing
 
 ## Screenshots
 
