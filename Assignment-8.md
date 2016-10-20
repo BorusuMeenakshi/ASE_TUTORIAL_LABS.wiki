@@ -89,25 +89,40 @@ When we click on get analysis button, user gets redirected to the analysis page!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot4.PNG)
 
+When the user clicks on click me button then basing on input values, the unrequired expenses percentage share json data is read and it its shown graphically here in this page!!
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot5.PNG)t
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot5.PNG)
+We enabled the cross origin resource sharing (cors) extension for the implementation of this mashup application as it
+involves sharing of resources among different platforms!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot9.PNG)
 
 ### Junit Tesing
 
+This is the Junit test case file for the savings rest service!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot6.PNG)
 
+This is the Junit test case file for the unrequired percentage share rest service!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot7.PNG)
+
+This is the Junit test case file for the required percentage share rest service!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot8.PNG)
 
 ### Json Data Output
 
+This is the json data output for savings rest service!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot12.png)
 
+This is the json data output for unrequired percentage share rest service!!
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot10.png)
+
+This is the json data output for required percentage share rest service!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot11.png)
 
