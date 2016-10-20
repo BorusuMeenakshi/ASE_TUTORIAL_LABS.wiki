@@ -79,7 +79,7 @@ This is the home page!!
 
 This is how the field opens up so we can enter our values here!!
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot2.PNG)how we
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot2.PNG)
 
 This is after the values are entered into the fields!!
 
@@ -91,7 +91,7 @@ When we click on get analysis button, user gets redirected to the analysis page!
 
 When the user clicks on click me button then basing on input values, the unrequired expenses percentage share json data is read and it its shown graphically here in this page!!
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot5.PNG)t
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot5.PNG)
 
 We enabled the cross origin resource sharing (cors) extension for the implementation of this mashup application as it
 involves sharing of resources among different platforms!!
