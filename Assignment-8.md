@@ -54,13 +54,16 @@ This is the synopsis for analysis page.
 
 ###Savings Rest Service
 
-In Savings Rest Service, we calculate the user is managing to save after subtracting all the expenses spent from the income received. So this service gives the output in form of JSON data which displays 
-
-
+In Savings Rest Service, we calculate what the user is managing to save after subtracting all the expenses spent from the income received. So this service gives the output in form of JSON data which displays income, expenditure and savings.
+So we use this data in our implementation of mashup.
 
 ###Unrequired expenses percentage share Rest Service
 
+In Unrequired expenses percentage Rest Service, we calculate the unrequired expenses share by utilizing all the income, expenditure(both required and unrequired)e. So, basing on these values we calculate the percentage of unrequired expenses and intimate about this to the user so that he/she gets awareness about their own budget statistics.
+
 ###Required expenses percentage share Rest Service
+
+In Required expenses percentage Rest Service, we calculate the required expenses share by utilizing all the income, expenditure(both required and unrequired)e. So, basing on these values we calculate the percentage of required expenses and intimate about this to the user so that he/she gets awareness about their own budget statistics.
 
 ###Junit Testing
 
