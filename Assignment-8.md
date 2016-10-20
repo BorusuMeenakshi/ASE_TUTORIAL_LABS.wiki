@@ -89,7 +89,7 @@ When we click on get analysis button, user gets redirected to the analysis page!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot4.PNG)
 
-When the user clicks on click me button then basing on input values, the unrequired expenses percentage share json data is read and it its shown graphically here in this page!!
+When the user clicks on click me button then basing on input values, the unrequired expenses percentage share json data is read and text field is updated with the value and its shown graphically here in this page!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot5.PNG)
 
