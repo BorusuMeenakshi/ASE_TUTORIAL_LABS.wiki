@@ -118,11 +118,11 @@ This is the json data output for savings rest service!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot12.png)
 
-This is the json data output for unrequired percentage share rest service!!
+This is the json data output for unrequired expenses percentage share rest service!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot10.png)
 
-This is the json data output for required percentage share rest service!!
+This is the json data output for required expenses percentage share rest service!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot11.png)
 
