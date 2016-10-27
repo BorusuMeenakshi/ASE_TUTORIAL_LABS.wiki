@@ -31,15 +31,17 @@ Using Node.js Express Framework, complete the following tasks.
 
 The Knowledge Graph Search API lets you find entities in the Google Knowledge Graph.
 
-Getting a ranked list of the most notable entities that match certain criteria. Predictively completing entities in a 
+Getting a ranked list of the most notable entities that match certain criteria. 
 
-search box. Annotating/organizing content using the Knowledge Graph entities.
+Predictively completing entities in a search box. 
+
+Annotating/organizing content using the Knowledge Graph entities.
 
 **Dandelion text classification analysis API**:
 
-This API classifies short documents into a set of user-defined classes. It's a very powerful and customizable tool for 
+This API classifies short documents into a set of user-defined classes. It's a very powerful and 
 
-text classification, and defining your own models.
+customizable tool for text classification, and defining your own models.
 
 
 The Rest Mashup Application consists of the following pages:
