@@ -56,22 +56,24 @@ The search field takes in the input that we need to enter to get the knowledge g
 
 In the TestRest js page
 
-###Savings Rest Service
+###Server js page
 
-In Savings Rest Service, we calculate what the user is managing to save after subtracting all the expenses spent from the income received. So this service gives the output in form of JSON data which displays income, expenditure and savings.
-So we use this data in our implementation of mashup.
 
-###Unrequired expenses percentage share Rest Service
 
+###Client js page
 In Unrequired expenses percentage Rest Service, we calculate the unrequired expenses share by utilizing all the income, expenditure(both required and unrequired)e. So, basing on these values we calculate the percentage of unrequired expenses and intimate about this to the user so that he/she gets awareness about their own budget statistics.
 
-###Required expenses percentage share Rest Service
+### privrst js page
+
 
 In Required expenses percentage Rest Service, we calculate the required expenses share by utilizing all the income, expenditure(both required and unrequired). So, basing on these values we calculate the percentage of required expenses and intimate about this to the user so that he/she gets awareness about their own budget statistics.
 
-###Junit Testing
+###Result page
 
 In Junit Testing, we write test cases so as to know if our code is working for real or not. So we write code for our main functions and then compare both expected and obtained output. If they are equal then test case output is a success but if not they are not equal hence resulting in a failure. As there are three rest services, I wrote three test case java files and on comparing got success for all the test cases.
+
+
+###Finresult page
  
 ## Screenshots
 
