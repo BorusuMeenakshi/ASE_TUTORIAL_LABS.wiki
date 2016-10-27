@@ -107,12 +107,6 @@ The finresult page is nothing but the final output of my private REST Service an
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_2.png?raw=true)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_8.png?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_8.PNG)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_9.png?raw=true)
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_10.png?raw=true)
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_6.png?raw=true)
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_7.png?raw=true)
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_8.PNG)
