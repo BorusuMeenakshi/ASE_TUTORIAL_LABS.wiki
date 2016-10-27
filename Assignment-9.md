@@ -109,9 +109,9 @@ This is Server.js running for setting up the HTTPServer for handling requests!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_1.png?raw=true)
 
-This is the Client.js running for handling the responses and also for setting the url pattern for home page so that the 
+This is the Client.js running for handling the responses and also for setting the URL pattern for home page 
 
-response is presented in an user friendly format!!
+so that the response is presented in an user-friendly format!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_2.png?raw=true)
 
@@ -127,22 +127,24 @@ This is the output we get from knowledge graph search API after we write in the 
  
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_4.PNG)
 
-This is the intermediate output that we get when we also have another public rest service API i.e. Dandelion text 
+This is the intermediate output that we get when we also have another public rest service API i.e. 
 
-classification API where we show the probability scores for the given data to be in that particular area!!
+Dandelion text classification API where we show the probability scores for the given data to be in 
+
+that particular area!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_5.PNG)
 
-This is the button at the end to use my private rest service, where highest of al probability scores is determined and the 
+This is the button at the end to use my private rest service, where highest of al probability scores
 
-corresponding area to that score is taken. So, in the end we show that the given text is more likely to be placed in that 
+is determined and the corresponding area to that score is taken. So, in the end we show that the given 
 
-area!!
+text is more likely to be placed in that area!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_6.PNG)
 
-This is the final output of both public REST Services and private rest service i.e. the whole final output of my REST 
+This is the final output of both public REST Services and private rest service i.e. the whole final output
 
-Mashup Application!!
+of my REST Mashup Application!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_7.PNG)
