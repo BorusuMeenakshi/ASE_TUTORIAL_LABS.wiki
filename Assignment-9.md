@@ -21,11 +21,11 @@ Using Node.js Express Framework, complete the following tasks.
 
 ## Description
 
-This REST Service mashup application is a mashup of two API'S they are as follows:
+**This REST Service mashup application is a mashup of two API'S they are as follows:**
 
-1. Google Knowledge Graph Search API
+**1. Google Knowledge Graph Search API**
 
-2. Dandelion text classification analysis API
+**2. Dandelion text classification analysis API**
 
 Google Knowledge Graph Search API:
 
