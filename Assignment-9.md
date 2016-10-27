@@ -33,7 +33,9 @@ The Rest Mashup Application consists of the following pages:
 
 5. privrst js page
 
-6. Result html
+6. Result page
+
+7. Finresult page
 
 
 ###Home Page
@@ -48,13 +50,11 @@ The Home page consists of a text field and three buttons they are:
 
 4. Classify button
 
-The search field takes in the input that we need to enter to get the knowledge graph output analysis. So in this field, we write the text that we need to get google knowledge graph analysis for. There are three buttons, where the click button when triggered, redirects you to the knowledge graph  
+The search field takes in the input that we need to enter to get the knowledge graph output analysis. So in this field, we write the text that we need to get google knowledge graph analysis for. There are three buttons, where the click button when triggered, redirects you to the knowledge graph analysis JSON data and we parse the data here so that the data is presented in an user-friendly format. When we click on another search button it boots up the page so that another search entry is accepted and when classify button is triggered it `redirects to another API service i.e. dandelion API, a semantic text analysis service where the output thrown by knowledge graph API is taken as input and this text is analyzed, finally yielding the output which is estimating what topic the text is referring to.  
 
-###Analysis Page
+###TestRest js page
 
-In the analysis page, there is a text field and progress bar. The text field displays the obtained and analyzed output. The progress bar shows us the graphical output. The output that we show through this mashup service is that how much percentage of users expenses are towards unrequired expenses zone. So, by knowing these values user can estimate how much shares of his/her income is actually being wasted so can accordingly save his/her share.
-The progress bar shows the user how much percentage share of unrequired expenses is the user spending.
-This is the synopsis for analysis page.
+In the TestRest js page
 
 ###Savings Rest Service
 
