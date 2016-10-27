@@ -62,74 +62,24 @@ In the Server.js page, we create Server which is similar to Apache HTTP Server a
 
 ###Client js page
 
-In the Client.js page, we handle the responses in contrast with the server where it handles requests. So, the requests are passed to server and response is found in form of a url, where url pattern for home page is mentioned so that the response can be viewed by the user.
+In the Client.js page, we handle the responses in contrast with the server where it handles requests. So, the requests are passed to server and response is found in form of a URL, where URL pattern for home page is mentioned so that the response can be viewed by the user.
 
 ### privrst js page
 
-Thihs is privrst page,
+This is a private rest service page and basing on output data thrown by the dandelion API which gives the probability score for each section. The probability such that the text input given belongs to that particular area. So in my rest service I have collected these all scores and compared them. On comparing, the area which corresponds to highest probabilty score is selected and thus gives an output saying at the end that this area is more suitable for text input given. 
 
 
 ###Result page
 
+The result page is nothing but simply the output of the mashup of both public services i.e. the final output of all areas and their probability scores for the text belonging to that particular area. So, this is the intermediate output page for mashup of public REST Services.
 
 
 ###Finresult page
+
+The finresult page is nothing but the final output of my private REST Service and public REST Services mashup. This page displays the highest probable area for what the given text is suitable for. This is all about finresut page.
  
 ## Screenshots
 
 ### Web Application
-
-This is the home page!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot1.PNG)
-
-This is how the field opens up so we can enter our values here!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot2.PNG)
-
-This is after the values are entered into the fields!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot3.PNG)
-
-When we click on get analysis button, user gets redirected to the analysis page!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot4.PNG)
-
-When the user clicks on click me button then basing on input values, the unrequired expenses percentage share json data is read and text field is updated with the value and its shown graphically here in this page!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot5.PNG)
-
-We enabled the cross origin resource sharing (cors) extension for the implementation of this mashup application as it
-involves sharing of resources among different platforms!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot9.PNG)
-
-### Junit Tesing
-
-This is the Junit test case file for the savings rest service!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot6.PNG)
-
-This is the Junit test case file for the unrequired percentage share rest service!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot7.PNG)
-
-This is the Junit test case file for the required percentage share rest service!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot8.PNG)
-
-### Json Data Output
-
-This is the json data output for savings rest service!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot12.png)
-
-This is the json data output for unrequired expenses percentage share rest service!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot10.png)
-
-This is the json data output for required expenses percentage share rest service!!
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB8/documentation/screenshot11.png)
 
 
