@@ -109,9 +109,9 @@ This is Server.js running for setting up the HTTPServer for handling requests!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_1.png?raw=true)
 
-This is the Client.js running for handling the responses and also for setting the URL pattern for home page 
+This is the Client.js running for handling the responses and also for setting the URL pattern 
 
-so that the response is presented in an user-friendly format!!
+for home page so that the response is presented in an user-friendly format!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_2.png?raw=true)
 
@@ -135,16 +135,15 @@ that particular area!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_5.PNG)
 
-This is the button at the end to use my private rest service, where highest of al probability scores
+This is the button at the end to use my private rest service, where highest of all 
 
-is determined and the corresponding area to that score is taken. So, in the end we show that the given 
+probability scores is determined and the corresponding area to that score is taken. 
 
-text is more likely to be placed in that area!!
+So, in the end we show that the given text is more likely to be placed in that area!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_6.PNG)
 
-This is the final output of both public REST Services and private rest service i.e. the whole final output
-
-of my REST Mashup Application!!
+This is the final output of both public REST Services and private rest service i.e. the whole final output of my REST 
+Mashup Application!!
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_7.PNG)
