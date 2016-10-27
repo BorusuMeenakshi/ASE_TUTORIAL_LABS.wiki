@@ -21,11 +21,26 @@ Using Node.js Express Framework, complete the following tasks.
 
 ## Description
 
-This REST Service mashup application is amashup of two API'S they are as follows:
+This REST Service mashup application is a mashup of two API'S they are as follows:
 
-1. Google Knowledge Graph API
+1. Google Knowledge Graph Search API
 
-2. Dandelion text semantic analysis API
+2. Dandelion text classification analysis API
+
+Google Knowledge Graph Search API:
+
+The Knowledge Graph Search API lets you find entities in the Google Knowledge Graph.
+
+Getting a ranked list of the most notable entities that match certain criteria. Predictively completing entities in a 
+
+search box. Annotating/organizing content using the Knowledge Graph entities.
+
+Dandelion text classification analysis API:
+
+This API classifies short documents into a set of user-defined classes. It's a very powerful and customizable tool for 
+
+text classification, and defining your own models.
+
 
 The Rest Mashup Application consists of the following pages:
 
@@ -88,6 +103,7 @@ The finresult page is nothing but the final output of my private REST Service an
 
 ### Web Application
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB9/documentation/Screenshot_1.png?raw=true)
 
 
 
