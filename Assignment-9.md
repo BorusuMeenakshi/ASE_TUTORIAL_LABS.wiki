@@ -27,7 +27,7 @@ Using Node.js Express Framework, complete the following tasks.
 
 **2. Dandelion text classification analysis API**
 
-Google Knowledge Graph Search API:
+**Google Knowledge Graph Search API:
 
 The Knowledge Graph Search API lets you find entities in the Google Knowledge Graph.
 
@@ -35,7 +35,7 @@ Getting a ranked list of the most notable entities that match certain criteria. 
 
 search box. Annotating/organizing content using the Knowledge Graph entities.
 
-Dandelion text classification analysis API:
+**Dandelion text classification analysis API:
 
 This API classifies short documents into a set of user-defined classes. It's a very powerful and customizable tool for 
 
