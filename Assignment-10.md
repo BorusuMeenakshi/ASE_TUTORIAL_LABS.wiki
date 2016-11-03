@@ -13,7 +13,7 @@
 
 * Provide options for update or delete user data 3.Deploy your application on to Amazon instance and share the URL.
 
-]# MongoDbLoginApplication
+# MongoDbLoginApplication
 
 ## Description
 
