@@ -27,10 +27,12 @@
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture5.PNG)
 
-
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture9.PNG)
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture10.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture11.1.PNG)
+
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/capture11.png)
 
