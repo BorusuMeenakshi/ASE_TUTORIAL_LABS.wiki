@@ -25,12 +25,6 @@
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture.PNG)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture5.PNG)
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture6.PNG)
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture7.PNG)
-
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture8.PNG)
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture9.PNG)
