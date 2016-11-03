@@ -19,5 +19,27 @@
 
 ## Screenshots
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture.PNG)
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture3.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture4.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture5.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture6.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture7.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture8.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture9.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture10.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/capture11.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/capture12.PNG)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/capture13.PNG)
 
