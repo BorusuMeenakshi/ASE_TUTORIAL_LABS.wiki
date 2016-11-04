@@ -68,7 +68,8 @@ There are 3 Pages on this assignment.
 * The update operation is working.
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/capture12.png)
 
-* 
+* This is an another Update operation working
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/capture13.png)
 
+* This is the deployment page in the the AWS Amazon web Service
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture14.PNG)
