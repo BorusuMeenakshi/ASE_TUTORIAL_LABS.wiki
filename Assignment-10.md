@@ -73,3 +73,7 @@ There are 3 Pages on this assignment.
 
 * This is the deployment page in the the AWS Amazon web Service
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture14.PNG)
+
+### Amazon url
+
+http://aselab10.aedcb6btx7.us-west-2.elasticbeanstalk.com/
