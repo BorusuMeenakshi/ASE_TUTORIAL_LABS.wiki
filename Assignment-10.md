@@ -76,4 +76,4 @@ There are 3 Pages on this assignment.
 
 ### Amazon url
 
-http://aselab10.aedcb6btx7.us-west-2.elasticbeanstalk.com/
+http://aselab10.aedcb6btx7.us-west-2.elasticbeanstalk.com/restService/user
