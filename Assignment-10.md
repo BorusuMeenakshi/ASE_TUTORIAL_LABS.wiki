@@ -37,18 +37,25 @@ There are 3 Pages on this assignment.
 
 # Deployment
 
+Deployment is done by exporting the file in eclipse IDE in .WAR format and uploading the file into AWS- Amazon Web Service platform. This link can be used to access the rest service.
 
 ## Screenshots
 
+This is the main landing page of the application
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture4.PNG)
 
+It can be seen that the details entered have been uploaded as per the console of browser.
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture3.PNG)
 
+The details can be seen in the Mlab interface
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture5.1.PNG)
 
+Now the details used earlier to register can be used to login.
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture.PNG)
 
+This is the home page for the application 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture9.PNG)
+
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/Capture10.PNG)
 
